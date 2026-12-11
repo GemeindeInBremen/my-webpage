@@ -1,191 +1,132 @@
 <!DOCTYPE html><html lang="de" data-l="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Die Gemeinde in Bremen</title>
+<meta name="description" content="Die Gemeinde in Bremen – Gläubige in der Stadt Bremen. Versammlung am Tag des Herrn im Bürgerzentrum Neue Vahr.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap">
 <style>
 :root{--bg:#fff;--alt:#f5f5f5;--tx:#444;--hd:#222;--ac:#2a9d8f;--hero:#1b2a33;--bd:#e3e3e3}
 @media (prefers-color-scheme:dark){:root{--bg:#161b1e;--alt:#1d2428;--tx:#c9d1d5;--hd:#f1f1f1;--bd:#2c353a}}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 "Open Sans",Arial,sans-serif}
-h1,h3,h4,nav,.btn{font-family:Montserrat,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.75 "Open Sans",Arial,sans-serif}
+h1,h2,h3,h4,.brand,.links a,.btn{font-family:Montserrat,Arial,sans-serif}
 html[data-l=de] .e,html[data-l=en] .d{display:none}
-nav{position:fixed;top:0;left:0;right:0;height:60px;background:rgba(27,42,51,.96);display:flex;align-items:center;justify-content:space-between;padding:0 18px;z-index:9;color:#fff}
-nav b{letter-spacing:2px;text-transform:uppercase;font-size:14px}
-.nr{display:flex;gap:10px}
-.lang{border:1px solid #fff;background:none;color:#fff;border-radius:3px;padding:4px 10px;font:600 12px Montserrat,Arial;cursor:pointer}
-#mp{display:none;position:fixed;top:60px;right:0;left:0;background:rgba(27,42,51,.98);padding:8px 18px 14px;z-index:8;max-height:calc(100vh - 60px);overflow:auto}
-#mp.o{display:block}
-#mp a{display:block;color:#fff;text-decoration:none;font:600 13px Montserrat,Arial;letter-spacing:1.5px;text-transform:uppercase;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15)}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:90px 20px 40px;background:linear-gradient(rgba(10,20,26,.55),rgba(10,20,26,.75)),linear-gradient(135deg,#2a4a5a,#14222a)}
-.hero h1{font-size:clamp(34px,8vw,72px);line-height:1.1;margin:0 0 20px;text-transform:uppercase;letter-spacing:3px;font-weight:700}
-.hero p{font:600 18px Montserrat,Arial;letter-spacing:3px;text-transform:uppercase;margin:0}
-.hb{display:flex;flex-direction:column;align-items:center}
-.badge{display:inline-block;background:#e63946;color:#fff;font:700 11px Montserrat,Arial;letter-spacing:1.5px;padding:3px 9px;border-radius:3px;margin-bottom:8px}
-.btn{display:inline-block;background:var(--ac);color:#fff;padding:11px 28px;text-decoration:none;letter-spacing:1px;font-size:13px;border-radius:3px;word-break:break-all}
-.vb{display:block;max-width:520px;margin:0 0 14px;text-align:center;line-height:1.5;padding:14px 20px;word-break:normal}
-section{padding:70px 20px}section:nth-of-type(even){background:var(--alt)}
-.w{max-width:860px;margin:0 auto}
-h3{color:var(--hd);text-transform:uppercase;letter-spacing:2px;font-size:26px;margin:0 0 22px}
-h4{color:var(--hd);letter-spacing:1px;font-size:16px;margin:28px 0 6px}
-ul{padding-left:20px}li{margin:5px 0}a{color:var(--ac);word-break:break-all}
-.vs{border-left:4px solid var(--ac);padding:2px 0 2px 16px;margin:28px 0 0}
-.vs p{margin:0 0 14px}
-figure{margin:26px 0;border:1px solid var(--bd);background:var(--bg);border-radius:4px;overflow:hidden}
-figure img{display:block;width:100%;height:auto}figcaption{padding:12px 16px;font-weight:600}
-.day{font:700 18px Montserrat,Arial;color:var(--hd);margin:30px 0 10px}
-.day:first-child{margin-top:0}
-.row{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--bd)}
-.row .t{font:600 14px Montserrat,Arial;color:var(--ac);white-space:nowrap}
-.row .s{display:block}
-.sep{border:0;border-top:2px dotted var(--bd);margin:26px 0}
-footer{background:var(--hero);color:#cfd8dc;text-align:center;padding:36px 20px;font-size:14px}
+header{position:fixed;top:0;left:0;right:0;height:64px;z-index:9;background:var(--bg);border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 24px}
+.brand{font-weight:700;font-size:15px;color:var(--hd);text-decoration:none;letter-spacing:.5px}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:var(--tx);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase}
+.links a:hover,.links a.hl{color:var(--ac)}
+.tools{display:flex;gap:8px}
+.tb{border:1px solid var(--ac);background:none;color:var(--ac);border-radius:3px;padding:5px 12px;font:600 12px Montserrat,Arial;cursor:pointer}
+#mb{display:none}
+@media(max-width:900px){
+ .links{display:none;position:fixed;top:64px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--bd);flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 12px;max-height:calc(100vh - 64px);overflow:auto}
+ .links.o{display:flex}.links a{padding:13px 0;border-bottom:1px solid var(--bd)}
+ #mb{display:inline-block}}
+.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:110px 22px 60px;background:linear-gradient(rgba(10,20,26,.55),rgba(10,20,26,.78)),linear-gradient(135deg,#2a4a5a,#14222a)}
+.hero h1{font-size:clamp(32px,7vw,62px);line-height:1.12;margin:0 0 18px;text-transform:uppercase;letter-spacing:3px;font-weight:700;max-width:14em}
+.hero p{font:600 16px Montserrat,Arial;letter-spacing:3px;text-transform:uppercase;margin:0 0 30px}
+.btn{display:inline-block;background:var(--ac);color:#fff;padding:12px 28px;text-decoration:none;letter-spacing:1px;font-size:13px;border-radius:3px;margin:5px}
+.btn.o{background:none;border:1px solid #fff}
+section{padding:72px 22px}section:nth-of-type(even){background:var(--alt)}
+.w{max-width:940px;margin:0 auto}
+h2{color:var(--hd);text-transform:uppercase;letter-spacing:2px;font-size:26px;margin:0 0 10px}
+h3{color:var(--hd);text-transform:uppercase;letter-spacing:1.5px;font-size:15px;margin:0 0 8px}
+.sub{margin:0 0 28px}
+.verse{border-left:4px solid var(--ac);padding:4px 0 4px 18px;margin:0 0 30px;font-style:italic}
+.verse small{display:block;font-style:normal;opacity:.75}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--bd);border-top:3px solid var(--ac);border-radius:4px;padding:22px}
+section:nth-of-type(even) .card{background:var(--bg)}
+.card p{margin:0 0 10px}
+.t{font:700 15px Montserrat,Arial;color:var(--ac);margin:0 0 6px}
+.card a.l,.ct a{color:var(--ac);font-weight:600;text-decoration:none}
+.news{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--hero);color:#e8eef0;border-radius:4px;padding:26px 30px}
+.news h3{color:#fff;font-size:17px}.news p{margin:0}.news .btn{margin:0}
+footer{background:var(--hero);color:#cfd8dc;padding:40px 22px 30px;font-size:14px}
+footer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+footer h4{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#fff;margin:0 0 8px}
+footer a{color:#cfd8dc;text-decoration:none;display:block;padding:2px 0}
 </style></head><body>
-<nav><b>Bremen</b><div class="nr"><button class="lang" onclick="mt()"><span class="d">Menü</span><span class="e">Menu</span></button><button class="lang" onclick="sw()" id="lb">EN</button></div></nav>
-<div id="mp" onclick="mt()">
-<a href="#videos"><span class="d">Videoaufnahmen</span><span class="e">Video recordings</span></a>
+<header>
+<a class="brand" href="index.html">DIE GEMEINDE IN BREMEN</a>
+<nav class="links" id="lk" onclick="mt(1)">
+<a href="#ueber"><span class="d">Über uns</span><span class="e">About us</span></a>
+<a href="#versammlungen"><span class="d">Versammlungen</span><span class="e">Meetings</span></a>
+<a href="#orte"><span class="d">Orte</span><span class="e">Places</span></a>
+<a href="#medien"><span class="d">Medien</span><span class="e">Media</span></a>
+<a href="#kontakt"><span class="d">Kontakt</span><span class="e">Contact</span></a>
+<a href="gruendung.html" class="hl"><span class="d">Gründung</span><span class="e">Founding</span></a>
+<a href="service.html" class="hl"><span class="d">Praktischer Dienst</span><span class="e">Practical service</span></a>
+</nav>
+<div class="tools"><button class="tb" id="mb" onclick="mt()"><span class="d">Menü</span><span class="e">Menu</span></button><button class="tb" id="lb" onclick="sw()">EN</button></div>
+</header>
+
+<div class="hero">
+<h1><span class="d">Willkommen bei der Gemeinde in Bremen</span><span class="e">Welcome to the Church in Bremen</span></h1>
+<p><span class="d">Gläubige in der Stadt Bremen</span><span class="e">Believers in the city of Bremen</span></p>
+<div><a class="btn" href="#versammlungen"><span class="d">Versammlungen</span><span class="e">Meetings</span></a><a class="btn o" href="#orte"><span class="d">Wo wir uns treffen</span><span class="e">Where we meet</span></a></div>
+</div>
+
+<section id="aktuelles"><div class="w">
+<div class="news"><div><h3><span class="d">Gründungsversammlung 18.10.2026</span><span class="e">Founding meeting, October 18, 2026</span></h3>
+<p><span class="d">Zeitplan, Videoaufnahmen und Informationen zur Gründung unserer Gemeinde.</span><span class="e">Schedule, video recordings and information about the founding of our church.</span></p></div>
+<a class="btn" href="gruendung.html"><span class="d">Zur Gründungsseite</span><span class="e">Go to the founding page</span></a></div>
+</div></section>
+
+<section id="ueber"><div class="w">
+<h2><span class="d">Über uns</span><span class="e">About us</span></h2>
+<div class="verse"><span class="d">„Denn wo zwei oder drei versammelt sind in meinem Namen, da bin ich mitten unter ihnen.“</span><span class="e">“For where two or three are gathered into My name, there am I in their midst.”</span><small><span class="d">Matthäus 18:20</span><span class="e">Matthew 18:20</span></small></div>
+<div class="grid">
+<div class="card"><h3><span class="d">Unser Name</span><span class="e">Our name</span></h3><p><span class="d">„Die Gemeinde in Bremen“ ist kein Eigenname, sondern eine Beschreibung: Wir sind Gläubige, die sich in der Stadt Bremen versammeln und alle Gläubigen in Christus aufnehmen.</span><span class="e">“The Church in Bremen” is not a brand name but a description: we are believers meeting in the city of Bremen, receiving all believers in Christ.</span></p></div>
+<div class="card"><h3><span class="d">Unser Stand</span><span class="e">Our standing</span></h3><p><span class="d">Unser Stand ist die Heilige Schrift und Christus selbst, in der Einheit des Leibes Christi, ohne sektiererische oder konfessionelle Trennung.</span><span class="e">Our standing is the Holy Scriptures and Christ Himself, in the oneness of the Body of Christ, without sectarian or denominational division.</span></p></div>
+<div class="card"><h3><span class="d">Unser Auftrag</span><span class="e">Our commission</span></h3><p><span class="d">Das Evangelium predigen, Christus als Leben darreichen und einander in Hausversammlungen und in der Gemeinde auferbauen.</span><span class="e">To preach the gospel, minister Christ as life, and build one another up in household meetings and in the church.</span></p></div>
+</div></div></section>
+
+<section id="versammlungen"><div class="w">
+<h2><span class="d">Versammlungen</span><span class="e">Meetings</span></h2>
+<p class="sub"><span class="d">Alle sind herzlich willkommen.</span><span class="e">Everyone is warmly welcome.</span></p>
+<div class="grid">
+<div class="card"><h3><span class="d">Tag des Herrn</span><span class="e">Lord's Day</span></h3><p class="t"><span class="d">Sonntags, 10:00–14:00 Uhr</span><span class="e">Sundays, 10:00–14:00</span></p><p><span class="d">10:00 Gebet, 10:30 Tisch des Herrn, danach Zeugnisse, Ermutigung und gemeinsames Liebesmahl.</span><span class="e">10:00 prayer, 10:30 Lord's table, followed by testimonies, encouragement and a shared love feast.</span></p></div>
+<div class="card"><h3><span class="d">Gebetsversammlung</span><span class="e">Prayer meeting</span></h3><p class="t"><span class="d">Dienstags, 19:00–20:00 Uhr</span><span class="e">Tuesdays, 19:00–20:00</span></p><p><span class="d">Gemeinsames Gebet für die Gemeinde und die Stadt.</span><span class="e">Praying together for the church and the city.</span></p></div>
+<div class="card"><h3><span class="d">Hausversammlungen</span><span class="e">Household meetings</span></h3><p class="t"><span class="d">Freitags</span><span class="e">Fridays</span></p><p><span class="d">In den Wohnungen der Geschwister. Bitte meldet euch vorher bei uns.</span><span class="e">In the homes of the saints. Please contact us beforehand.</span></p></div>
+</div></div></section>
+
+<section id="orte"><div class="w">
+<h2><span class="d">Versammlungsorte</span><span class="e">Meeting places</span></h2>
+<p class="sub"><span class="d">Wir haben noch keinen eigenen Versammlungsraum und mieten regelmäßig diese Räume.</span><span class="e">We do not have our own meeting hall yet and regularly rent these rooms.</span></p>
+<div class="grid">
+<div class="card"><h3>Bürgerzentrum Neue Vahr</h3><p>Berliner Freiheit 10<br>28327 Bremen</p><p><span class="d">Straßenbahn 1 bis „Berliner Freiheit“, dann durch das Einkaufszentrum zum hinteren Ausgang und rechts.</span><span class="e">Tram line 1 to “Berliner Freiheit”, then through the shopping center to the rear exit and turn right.</span></p><a class="l" href="https://maps.app.goo.gl/nUfb8MZgdiMUweER6" target="_blank" rel="noopener">Google Maps →</a></div>
+<div class="card"><h3>Treffpunkt Ulrichsstraße</h3><p>Ulrichsstraße 4<br>28213 Bremen</p><a class="l" href="https://maps.app.goo.gl/UZ8oGD6snzBDwo1j9" target="_blank" rel="noopener">Google Maps →</a></div>
+</div></div></section>
+
+<section id="medien"><div class="w">
+<h2><span class="d">Videos &amp; Folien</span><span class="e">Videos &amp; Slides</span></h2>
+<p class="sub"><span class="d">Lernt uns kennen.</span><span class="e">Get to know us.</span></p>
+<div class="grid">
+<div class="card"><h3><span class="d">Alle Aufnahmen</span><span class="e">All recordings</span></h3><p><span class="d">Playlist mit den vollständigen Videos.</span><span class="e">Playlist with the full videos.</span></p><a class="l" href="https://youtube.com/playlist?list=PLUfW2CRNUGxo&si=BTsaI-Xeb_urkYxA" target="_blank" rel="noopener">Playlist →</a></div>
+<div class="card"><h3><span class="d">Folien</span><span class="e">Slides</span></h3><p><span class="d">Unsere Vorstellung als Präsentation.</span><span class="e">Our introduction as a presentation.</span></p><a class="l" href="https://docs.google.com/presentation/d/1DV0uAmmmwCKOzgRHguymG59RZa99D4NIoMRkgLMmXkM/edit?usp=drivesdk" target="_blank" rel="noopener">Google Slides →</a></div>
+</div></div></section>
+
+<section id="kontakt"><div class="w ct">
+<h2><span class="d">Kontakt</span><span class="e">Contact</span></h2>
+<p><span class="d">Wir freuen uns von euch zu hören! Ruft uns einfach an oder kommt vorbei.</span><span class="e">We look forward to hearing from you! Just call us or come by.</span></p>
+<p><b><span class="d">Bruder Ethaniel</span><span class="e">Brother Ethaniel</span></b><br><a href="tel:+491622472282">+49 162 2472282</a></p>
+<p><span class="d">Versammlung am Tag des Herrn:</span><span class="e">Lord's Day meeting:</span> Bürgerzentrum Neue Vahr, Berliner Freiheit 10, 28327 Bremen</p>
+</div></section>
+
+<footer><div class="w">
+<div><h4>Die Gemeinde in Bremen</h4><span class="d">Gläubige in der Stadt Bremen.</span><span class="e">Believers in the city of Bremen.</span></div>
+<div><h4><span class="d">Seiten</span><span class="e">Pages</span></h4>
+<a href="index.html"><span class="d">Startseite</span><span class="e">Home</span></a>
+<a href="gruendung.html"><span class="d">Gründung</span><span class="e">Founding</span></a>
 <a href="events.html"><span class="d">Termine</span><span class="e">Events</span></a>
-<a href="service.html"><span class="d">Praktischer Dienst</span><span class="e">Practical service</span></a>
-<a href="#schedule"><span class="d">Zeitplan</span><span class="e">Schedule</span></a>
-<a href="#news"><span class="d">Neue Informationen</span><span class="e">New Information</span></a>
-<a href="#arrival"><span class="d">Ankommen</span><span class="e">Arrival</span></a>
-<a href="#previous"><span class="d">Bisherige Ankündigungen</span><span class="e">Previous Announcements</span></a>
-<a href="#parking"><span class="d">Parkinformationen</span><span class="e">Parking Information</span></a>
-<a href="#help"><span class="d">Weitere Mithilfe</span><span class="e">Additional Help Needed</span></a>
-</div>
-
-<header class="hero"><h1>Die Gemeinde in Bremen</h1>
-<p><span class="d">18.10.2026</span><span class="e">October 18, 2026</span></p>
-<div style="margin-top:28px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center;align-items:flex-end">
-<div class="hb"><span class="badge"><span class="d">NEU – AKTUALISIERT</span><span class="e">NEW – UPDATED</span></span><a class="btn" href="#videos"><span class="d">Videoaufnahmen</span><span class="e">Video recordings</span></a></div>
-<div class="hb"><span class="badge"><span class="d">NEU – AKTUALISIERT</span><span class="e">NEW – UPDATED</span></span><a class="btn" href="events.html"><span class="d">Termine &amp; Wöchentliche Treffen</span><span class="e">Events &amp; Weekly meetings</span></a></div>
-</div></header>
-
-<section id="videos"><div class="w">
-<span class="badge"><span class="d">NEU – AKTUALISIERT</span><span class="e">NEW – UPDATED</span></span>
-<h3><span class="d">Videoaufnahmen</span><span class="e">Video recordings</span></h3>
-<a class="btn vb" href="https://youtu.be/O5FJGnatKNo?si=ju0YESq-bWldmOvt" target="_blank" rel="noopener"><span class="d">Gekürzte Version mit englischen Untertiteln</span><span class="e">Edited version with English subtitles</span></a>
-<a class="btn vb" href="https://youtube.com/playlist?list=PLUfW2CRNUGxo&si=pKZU135UVDzULk06" target="_blank" rel="noopener"><span class="d">Vollversion im Originalton ohne Untertitel (4 Videos)</span><span class="e">Full-length original audio without subtitles (4 videos)</span></a>
-<div class="vs">
-<p class="e">At the end of Genesis, the gentile priest daughter, Asenath, married to Joseph, which signified Church married to Christ while He was abandoned by His people.</p>
-<p class="e">This very Christ, who is real Zaphenath-paneah, the secret revealer, the life supplier and the savior of the world.</p>
-<p class="e">In this age as in seven years of femine, Church especially in the gentile world, married to rich Christ, allow Him to be revealed much more.</p>
-<p class="d">Am Ende des 1. Buches Mose heiratete die Priestertochter aus den Nationen, Asenat, Joseph; das bedeutet, dass die Gemeinde mit Christus verheiratet ist, während Er von Seinem Volk verlassen war.</p>
-<p class="d">Dieser Christus ist der wirkliche Zafenat-Paneach, der Offenbarer des Geheimnisses, der Lebensspender und der Retter der Welt.</p>
-<p class="d">In diesem Zeitalter, wie in den sieben Jahren der Hungersnot, lässt die Gemeinde – besonders in der Welt der Nationen – verheiratet mit dem reichen Christus, zu, dass Er viel mehr offenbart wird.</p>
-</div>
-</div></section>
-
-<section id="schedule"><div class="w">
-<div class="day"><span class="d">17.10. Samstag:</span><span class="e">17.Oct. Saturday：</span></div>
-<div class="row"><span class="t">12:00-13:00</span><span><span class="d">Taufe der Neuen</span><span class="e">New ones baptism</span></span></div>
-<div class="row"><span class="t">14:00-17:00</span><span><span class="d">Vermengungszeit in den Haushalten</span><span class="e">Blending time in household</span>
-<span class="s"><span class="d">Familie Chai</span><span class="e">Family Chai</span></span>
-<span class="s"><span class="d">Familie Khaled</span><span class="e">Family Khaled</span></span>
-<span class="s"><span class="d">Familie König</span><span class="e">Family König</span></span>
-<span class="s"><span class="d">Familie Nosenko</span><span class="e">Family Nosenko</span></span>
-<span class="s"><span class="d">Familie Pardedes</span><span class="e">Family Pardedes</span></span>
-<span class="s"><span class="d">Familie Pogorelov</span><span class="e">Family Pogorelov</span></span>
-<span class="s"><span class="d">Familie Wu</span><span class="e">Family Wu</span></span>
-<span class="s"><span class="d">Schwesternhäuser</span><span class="e">Sister houses</span></span>
-<span class="s"><span class="d">Kontakt: Bruder Ethaniel +49 1622472282</span><span class="e">Contact: Brother Ethaniel +49 162 2472282</span></span><!-- 補充 -->
-</span></div>
-<hr class="sep">
-<div class="day"><span class="d">18.10. Tag des Herrn</span><span class="e">18.Oct. LD</span></div>
-<div class="row"><span class="t">08:00</span><span><span class="d">Frühes Kommen für die Vorbereitungen</span><span class="e">Early arrival for preparations</span></span></div><!-- 補充 -->
-<div class="row"><span class="t">10:00-10:30</span><span><span class="d">Gebet</span><span class="e">prayer</span></span></div>
-<a class="btn" style="margin:10px 0 6px" href="https://us06web.zoom.us/j/82362169381?pwd=gt2axZCMq4UlXKva3XgEzSkeYu11Ii.1" target="_blank" rel="noopener"><span class="d">Zoom: Versammlung &amp; Übersetzung</span><span class="e">Zoom: Meeting &amp; Translation</span></a>
-<div class="row"><span class="t">10:30-11:10</span><span><span class="d">Tisch des Herrn</span><span class="e">LT</span></span></div>
-<div class="row"><span class="t">11:10-11:40</span><span>
-<span class="s"><span class="d">- Gemeindewachstum *8 Min.</span><span class="e">- Church growth *8 min</span></span>
-<span class="s"><span class="d">- Zeugnis * 22 Min.</span><span class="e">- Testimony * 22 min</span></span>
-<span class="s"><span class="d">(Übersetzung über Zoom)</span><span class="e">(translation on zoom)</span></span></span></div>
-<div class="row"><span class="t">11:40-12:25</span><span><b><span class="d">Ermutigung von den Mitarbeitern</span><span class="e">Encouragement from coworkers</span></b></span></div>
-<div class="row"><span class="t">12:25-12:30</span><span><span class="d">Ankündigungen</span><span class="e">Announcement</span></span></div>
-<div class="row"><span class="t">12:30-12:45</span><span><span class="d">Foto &amp; Video für Berichtserstellung</span><span class="e">Photo &amp; Video for reporting</span></span></div>
-<div class="row"><span class="t">12:45-14:00</span><span><span class="d">Liebesmahl</span><span class="e">Love feast</span>
-<span class="s"><span class="d">Wasser und Lunchpakete</span><span class="e">Water and lunch packages</span></span><!-- 補充 -->
-</span></div>
-<div class="row"><span class="t">14:00-15:00</span><span><span class="d">Aufräumen</span><span class="e">Clean up</span></span></div>
-</div></section>
-
-<section id="news"><div class="w">
-<p><span class="d">Liebe Geschwister,</span><span class="e">Dear saints,</span></p>
-<p><span class="d">die folgende E-Mail wurde an die angemeldeten Geschwister für die Versammlung am <b>18.10.2026</b> verschickt. Wir teilen sie auch hier zur Information.</span><span class="e">The following email has been sent to the registered saints for the meeting on <b>October 18, 2026</b>. We are also sharing it here for your information.</span></p>
-
-<h3><span class="d">Neue Informationen</span><span class="e">New Information</span></h3>
-
-<h4><span class="d">1. Zeit mit den Kindern:</span><span class="e">1. Time with the Children:</span></h4>
-<ul>
-<li><span class="d">Es wird <b>keinen Kinderdienst</b> geben. Die Eltern sind selbst für ihre Kinder verantwortlich.</span><span class="e">There will be <b>no children's service</b>. Parents are responsible for their own children.</span></li>
-<li><span class="d">Wir ermutigen die Eltern, deren Kinder an den Kinderversammlungen teilnehmen werden, Brettspiele oder Spielzeug für ihre Kinder mitzubringen.</span><span class="e">We encourage parents whose children will attend the children's meetings to bring board games or toys for their children.</span></li>
-</ul>
-
-<h4><span class="d">2. Weiterleitung:</span><span class="e">2. Forwarding:</span></h4>
-<p><span class="d">Falls ihr andere Geschwister angemeldet habt, die diese E-Mail nicht direkt erhalten haben, leitet die Informationen bitte an sie weiter, damit alle angemeldeten Geschwister informiert sind.</span><span class="e">If you have registered other saints who did not receive this email directly, please forward this information to them so that all registered saints are informed.</span></p>
-
-<h4 id="arrival"><span class="d">3. Ankommen:</span><span class="e">3. Arrival:</span></h4>
-<ul>
-<li><span class="d">Geschwister, die bei den Vorbereitungen helfen möchten, können gerne <b>bereits um 8:00 Uhr</b> kommen. Die Gebetszeit für die Brüder beginnt um <b>10:00 Uhr</b>.</span><span class="e">Saints who would like to help with the preparations are welcome to arrive <b>as early as 8:00 AM</b>. The brothers' prayer time will begin at <b>10:00 AM</b>.</span></li>
-<li><span class="d"><b>Anfahrt:</b> Mit der Straßenbahn 1 bis zur Haltestelle <b>Berliner Freiheit</b> fahren. Anschließend durch das Einkaufszentrum gehen und am hinteren Ausgang nach rechts abbiegen.</span><span class="e"><b>Directions:</b> Take tram line 1 to <b>Berliner Freiheit</b>. Walk through the shopping center and turn right at the rear exit.</span></li>
-<li><span class="d"><b>Veranstaltungsort:</b> Bürgerzentrum Neue Vahr (Berliner Freiheit 10, 28327 Bremen)</span><span class="e"><b>Meeting Location:</b> Bürgerzentrum Neue Vahr (Berliner Freiheit 10, 28327 Bremen)</span><br><a href="https://maps.app.goo.gl/uinVAdqJncXjarL57" target="_blank" rel="noopener">https://maps.app.goo.gl/uinVAdqJncXjarL57</a></li>
-</ul>
-
-<figure><img src="1000149696.jpg" alt=""><figcaption><span class="d">1.Etage Übergang</span><span class="e">1st floor transition</span></figcaption></figure>
-<figure><img src="1000149697.png" alt=""><figcaption><span class="d">durch das Einkaufszentrum</span><span class="e">Through the shopping center</span></figcaption></figure>
-<figure><img src="1000149695.jpg" alt=""><figcaption><span class="d">Bus Ausstieg zu Haupteingang</span><span class="e">Bus exit to main entrance</span></figcaption></figure>
-
-<h4><span class="d">4. Vermengungszeit in verschiedenen Haushalten:</span><span class="e">4. Blending Time in Different Homes:</span></h4>
-<p><span class="d">Geschwister, die bereits am <b>Samstag, 17.10.,</b> anreisen und daran teilnehmen möchten, können gerne Bruder Ethaniel kontaktieren: <a href="tel:+491622472282">+49 1622472282</a>.</span><span class="e">Saints who will arrive on <b>Saturday, October 17</b>, and would like to participate may contact Brother Ethaniel at <a href="tel:+491622472282">+49 162 2472282</a>.</span></p>
-<p><span class="d">Die Vermengungszeit findet von <b>14:00 bis 17:00 Uhr</b> statt.</span><span class="e">The blending time will take place from <b>2:00 PM to 5:00 PM</b>.</span></p>
-</div></section>
-
-<section id="previous"><div class="w">
-<h3><span class="d">Bisherige Ankündigungen</span><span class="e">Previous Announcements</span></h3>
-
-<h4><span class="d">1. Stornierung:</span><span class="e">1. Cancellation:</span></h4>
-<p><span class="d">Bitte informiert uns <b>umgehend</b>, falls ihr eure Anmeldung stornieren müsst. So können wir die Anzahl der Lunchpakete besser planen und Überschüsse vermeiden.</span><span class="e">Please inform us <b>immediately</b> if you need to cancel your registration. This will help us better plan the number of lunch packages and avoid unnecessary leftovers.</span></p>
-
-<h4><span class="d">2. Zwei Kinderräume:</span><span class="e">2. Two Children's Rooms:</span></h4>
-<ul>
-<li><span class="d">Babys und Kleinkinder (<b>0–5 Jahre</b>)</span><span class="e">Babies and toddlers (<b>0–5 years old</b>)</span></li>
-<li><span class="d">Schulkinder (<b>6–12 Jahre</b>)</span><span class="e">Schoolchildren (<b>6–12 years old</b>)</span></li>
-</ul>
-
-<h4><span class="d">3. Jugendliche (13–19 Jahre):</span><span class="e">3. Young People (13–19 years old):</span></h4>
-<p><span class="d">Wir ermutigen alle geretteten und getauften Jugendlichen, mit ihren Eltern an der Versammlung teilzunehmen.</span><span class="e">We encourage all saved and baptized young people to attend the meeting with their parents.</span></p>
-
-<h4><span class="d">4. Verpflegung:</span><span class="e">4. Food and Drinks:</span></h4>
-<p><span class="d">Für alle Teilnehmer werden <b>Wasser und Lunchpakete</b> bereitgestellt.</span><span class="e"><b>Water and lunch packages</b> will be provided for all participants.</span></p>
-
-<h4><span class="d">5. Übersetzung:</span><span class="e">5. Translation:</span></h4>
-<p><span class="d">Für <b>Englisch, Chinesisch und Russisch</b> wird eine Übersetzung über <b>Zoom</b> angeboten. Bitte bringt ein <b>eigenes Smartphone und Kopfhörer</b> mit.</span><span class="e">Translation into <b>English, Chinese, and Russian</b> will be available via <b>Zoom</b>. Please bring your <b>own smartphone and headphones</b>.</span></p>
-<a class="btn" href="https://us06web.zoom.us/j/82362169381?pwd=gt2axZCMq4UlXKva3XgEzSkeYu11Ii.1" target="_blank" rel="noopener"><span class="d">Zoom: Versammlung &amp; Übersetzung</span><span class="e">Zoom: Meeting &amp; Translation</span></a>
-</div></section>
-
-<section id="parking"><div class="w">
-<h3><span class="d">Parkinformationen</span><span class="e">Parking Information</span></h3>
-<ul>
-<li>Parkdeck Berliner Freiheit:<br><a href="https://maps.app.goo.gl/2sn2U1Ya9gwyFsM66" target="_blank" rel="noopener">https://maps.app.goo.gl/2sn2U1Ya9gwyFsM66</a></li>
-<li><span class="d"><b>Öffnungszeiten:</b> 08:00–21:00 Uhr</span><span class="e"><b>Opening hours:</b> 8:00 AM–9:00 PM</span></li>
-<li><span class="d"><b>Erste 2 Stunden:</b> kostenlos</span><span class="e"><b>First 2 hours:</b> Free</span></li>
-<li><span class="d"><b>Dritte Stunde:</b> 1,00 €</span><span class="e"><b>Third hour:</b> €1.00</span></li>
-<li><span class="d"><b>Jede weitere Stunde:</b> 1,50 €</span><span class="e"><b>Each additional hour:</b> €1.50</span></li>
-</ul>
-<p><span class="d">Es gibt einen direkten Zugang durch das Einkaufszentrum von der 1. Etage (siehe Bilder in der E-Mail).</span><span class="e">There is direct access through the shopping center from the first floor (see pictures in the email).</span></p>
-</div></section>
-
-<section id="help"><div class="w">
-<h3><span class="d">Weitere Mithilfe</span><span class="e">Additional Help Needed</span></h3>
-<p><span class="d">Wir benötigen hauptsächlich noch Unterstützung bei der <b>Platzanweisung</b>.</span><span class="e">We mainly still need assistance with <b>ushering</b>.</span></p>
-<p><span class="d">Wer mithelfen möchte, kann sich gerne über das folgende Formular anmelden:</span><span class="e">Those who would like to help can register using the following form:</span></p>
-<a class="btn" href="https://docs.google.com/forms/d/1LtnLV0-RbxzUwsfVkYv6YM7HftEZrLLjBpjU3vz9N58/preview" target="_blank" rel="noopener">https://docs.google.com/forms/d/1LtnLV0-RbxzUwsfVkYv6YM7HftEZrLLjBpjU3vz9N58/preview</a>
-</div></section>
-
-<footer><span class="d">Mit überströmender Gnade des Herrn,<br>Die Brüder in Bremen</span><span class="e">With the Lord's overflowing grace,<br>The brothers in Bremen</span></footer>
+<a href="service.html"><span class="d">Praktischer Dienst</span><span class="e">Practical service</span></a></div>
+<div><h4><span class="d">Kontakt</span><span class="e">Contact</span></h4>+49 162 2472282<br>Berliner Freiheit 10, 28327 Bremen</div>
+</div></footer>
 
 <script>
-function mt(){document.getElementById('mp').classList.toggle('o')}
+function mt(c){var m=document.getElementById('lk');if(c)m.classList.remove('o');else m.classList.toggle('o')}
 function sw(){var h=document.documentElement,l=h.dataset.l==='de'?'en':'de';h.dataset.l=l;h.lang=l;document.getElementById('lb').textContent=l==='de'?'EN':'DE';try{localStorage.setItem('l',l)}catch(e){}}
 try{if(localStorage.getItem('l')==='en')sw()}catch(e){}
-</
+</script></body></html>
