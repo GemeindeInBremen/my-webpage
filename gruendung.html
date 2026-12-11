@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="de" data-l="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Die Gemeinde in Bremen</title>
+<title>Die Gemeinde in Bremen – Gründung</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap">
 <style>
 :root{--bg:#fff;--alt:#f5f5f5;--tx:#444;--hd:#222;--ac:#2a9d8f;--hero:#1b2a33;--bd:#e3e3e3}
@@ -40,9 +40,11 @@ figure img{display:block;width:100%;height:auto}figcaption{padding:12px 16px;fon
 .row .s{display:block}
 .sep{border:0;border-top:2px dotted var(--bd);margin:26px 0}
 footer{background:var(--hero);color:#cfd8dc;text-align:center;padding:36px 20px;font-size:14px}
+footer a{color:#cfd8dc}
 </style></head><body>
 <nav><b>Bremen</b><div class="nr"><button class="lang" onclick="mt()"><span class="d">Menü</span><span class="e">Menu</span></button><button class="lang" onclick="sw()" id="lb">EN</button></div></nav>
 <div id="mp" onclick="mt()">
+<a href="index.html"><span class="d">Startseite</span><span class="e">Home</span></a>
 <a href="#videos"><span class="d">Videoaufnahmen</span><span class="e">Video recordings</span></a>
 <a href="events.html"><span class="d">Termine</span><span class="e">Events</span></a>
 <a href="service.html"><span class="d">Praktischer Dienst</span><span class="e">Practical service</span></a>
@@ -88,11 +90,11 @@ footer{background:var(--hero);color:#cfd8dc;text-align:center;padding:36px 20px;
 <span class="s"><span class="d">Familie Pogorelov</span><span class="e">Family Pogorelov</span></span>
 <span class="s"><span class="d">Familie Wu</span><span class="e">Family Wu</span></span>
 <span class="s"><span class="d">Schwesternhäuser</span><span class="e">Sister houses</span></span>
-<span class="s"><span class="d">Kontakt: Bruder Ethaniel +49 1622472282</span><span class="e">Contact: Brother Ethaniel +49 162 2472282</span></span><!-- 補充 -->
+<span class="s"><span class="d">Kontakt: Bruder Ethaniel +49 1622472282</span><span class="e">Contact: Brother Ethaniel +49 162 2472282</span></span>
 </span></div>
 <hr class="sep">
 <div class="day"><span class="d">18.10. Tag des Herrn</span><span class="e">18.Oct. LD</span></div>
-<div class="row"><span class="t">08:00</span><span><span class="d">Frühes Kommen für die Vorbereitungen</span><span class="e">Early arrival for preparations</span></span></div><!-- 補充 -->
+<div class="row"><span class="t">08:00</span><span><span class="d">Frühes Kommen für die Vorbereitungen</span><span class="e">Early arrival for preparations</span></span></div>
 <div class="row"><span class="t">10:00-10:30</span><span><span class="d">Gebet</span><span class="e">prayer</span></span></div>
 <a class="btn" style="margin:10px 0 6px" href="https://us06web.zoom.us/j/82362169381?pwd=gt2axZCMq4UlXKva3XgEzSkeYu11Ii.1" target="_blank" rel="noopener"><span class="d">Zoom: Versammlung &amp; Übersetzung</span><span class="e">Zoom: Meeting &amp; Translation</span></a>
 <div class="row"><span class="t">10:30-11:10</span><span><span class="d">Tisch des Herrn</span><span class="e">LT</span></span></div>
@@ -104,7 +106,7 @@ footer{background:var(--hero);color:#cfd8dc;text-align:center;padding:36px 20px;
 <div class="row"><span class="t">12:25-12:30</span><span><span class="d">Ankündigungen</span><span class="e">Announcement</span></span></div>
 <div class="row"><span class="t">12:30-12:45</span><span><span class="d">Foto &amp; Video für Berichtserstellung</span><span class="e">Photo &amp; Video for reporting</span></span></div>
 <div class="row"><span class="t">12:45-14:00</span><span><span class="d">Liebesmahl</span><span class="e">Love feast</span>
-<span class="s"><span class="d">Wasser und Lunchpakete</span><span class="e">Water and lunch packages</span></span><!-- 補充 -->
+<span class="s"><span class="d">Wasser und Lunchpakete</span><span class="e">Water and lunch packages</span></span>
 </span></div>
 <div class="row"><span class="t">14:00-15:00</span><span><span class="d">Aufräumen</span><span class="e">Clean up</span></span></div>
 </div></section>
@@ -182,10 +184,11 @@ footer{background:var(--hero);color:#cfd8dc;text-align:center;padding:36px 20px;
 <a class="btn" href="https://docs.google.com/forms/d/1LtnLV0-RbxzUwsfVkYv6YM7HftEZrLLjBpjU3vz9N58/preview" target="_blank" rel="noopener">https://docs.google.com/forms/d/1LtnLV0-RbxzUwsfVkYv6YM7HftEZrLLjBpjU3vz9N58/preview</a>
 </div></section>
 
+<p style="text-align:center;margin:0;padding:28px 20px;background:var(--bg)"><a href="index.html"><span class="d">← Startseite</span><span class="e">← Home</span></a></p>
 <footer><span class="d">Mit überströmender Gnade des Herrn,<br>Die Brüder in Bremen</span><span class="e">With the Lord's overflowing grace,<br>The brothers in Bremen</span></footer>
 
 <script>
 function mt(){document.getElementById('mp').classList.toggle('o')}
 function sw(){var h=document.documentElement,l=h.dataset.l==='de'?'en':'de';h.dataset.l=l;h.lang=l;document.getElementById('lb').textContent=l==='de'?'EN':'DE';try{localStorage.setItem('l',l)}catch(e){}}
 try{if(localStorage.getItem('l')==='en')sw()}catch(e){}
-</
+</script></body></html>
